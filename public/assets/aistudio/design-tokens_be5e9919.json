@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "gaz-express-design-tokens",
+  "version": "1.0.0",
+  "description": "Design tokens for GAZ EXPRESS PWA — derived from UX/UI Spec v2.0",
+  "color": {
+    "primary": {
+      "value": "#F26B1D",
+      "type": "color",
+      "description": "Orange — actions primaires, CTA, accents"
+    },
+    "primaryDark": {
+      "value": "#E85D1A",
+      "type": "color",
+      "description": "Orange foncé — hover/active states"
+    },
+    "primaryLight": {
+      "value": "#FA9B5C",
+      "type": "color",
+      "description": "Orange clair — backgrounds subtils"
+    },
+    "trust": {
+      "value": "#14213D",
+      "type": "color",
+      "description": "Bleu nuit — navigation, titres, confiance, texte principal"
+    },
+    "trustLight": {
+      "value": "#1A2A4A",
+      "type": "color",
+      "description": "Bleu nuit clair — hover nav"
+    },
+    "success": {
+      "value": "#168B55",
+      "type": "color",
+      "description": "Vert — succès, stock disponible, validation"
+    },
+    "warning": {
+      "value": "#F2A900",
+      "type": "color",
+      "description": "Jaune — attention, attente, stock faible"
+    },
+    "error": {
+      "value": "#D62828",
+      "type": "color",
+      "description": "Rouge — erreur, alerte, stock nul, paiement échoué"
+    },
+    "background": {
+      "value": "#F7F7F5",
+      "type": "color",
+      "description": "Fond principal — pages, cartes"
+    },
+    "surface": {
+      "value": "#FFFFFF",
+      "type": "color",
+      "description": "Blanc — surfaces élevées, inputs, modales"
+    },
+    "textPrimary": {
+      "value": "#14213D",
+      "type": "color",
+      "description": "Texte principal"
+    },
+    "textSecondary": {
+      "value": "#4A4A4A",
+      "type": "color",
+      "description": "Texte secondaire, légendes, placeholders"
+    },
+    "textOnPrimary": {
+      "value": "#FFFFFF",
+      "type": "color",
+      "description": "Texte sur fond orange (boutons primaires)"
+    },
+    "textOnDark": {
+      "value": "#FFFFFF",
+      "type": "color",
+      "description": "Texte sur fond bleu nuit (nav, header)"
+    },
+    "border": {
+      "value": "#CCCCCC",
+      "type": "color",
+      "description": "Bordures par défaut inputs, cartes"
+    },
+    "borderFocus": {
+      "value": "#F26B1D",
+      "type": "color",
+      "description": "Bordure focus inputs"
+    },
+    "overlay": {
+      "value": "rgba(20,33,61,0.5)",
+      "type": "color",
+      "description": "Overlay modales, bottom sheets"
+    }
+  },
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px",
+    "2xl": "48px",
+    "3xl": "64px"
+  },
+  "radius": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "12px",
+    "lg": "16px",
+    "xl": "24px",
+    "full": "9999px"
+  },
+  "shadow": {
+    "sm": "0 1px 2px rgba(20,33,61,0.06)",
+    "md": "0 4px 12px rgba(20,33,61,0.1)",
+    "lg": "0 12px 28px rgba(20,33,61,0.12)"
+  },
+  "typography": {
+    "fontFamily": {
+      "base": "Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+      "mono": "JetBrains Mono, SF Mono, Menlo, Consolas, monospace"
+    },
+    "fontSize": {
+      "xs": "12px",
+      "sm": "14px",
+      "base": "16px",
+      "lg": "18px",
+      "xl": "20px",
+      "2xl": "24px",
+      "3xl": "32px",
+      "4xl": "48px"
+    },
+    "fontWeight": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "lineHeight": {
+      "tight": 1.15,
+      "normal": 1.5,
+      "relaxed": 1.6
+    },
+    "letterSpacing": {
+      "tight": "-0.02em",
+      "normal": "0",
+      "wide": "0.02em"
+    }
+  },
+  "animation": {
+    "fast": "150ms",
+    "normal": "250ms",
+    "slow": "350ms",
+    "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+    "easingMicro": "cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "0px",
+    "tablet": "768px",
+    "desktop": "1024px",
+    "wide": "1280px"
+  },
+  "zIndex": {
+    "base": 0,
+    "dropdown": 100,
+    "sticky": 200,
+    "modal": 1000,
+    "toast": 2000,
+    "tooltip": 3000
+  },
+  "touchTarget": {
+    "minimum": "44px",
+    "recommended": "48px"
+  },
+  "semanticColors": {
+    "status": {
+      "available": { "bg": "#E8F5ED", "text": "#168B55", "icon": "check" },
+      "low": { "bg": "#FFF3E0", "text": "#F2A900", "icon": "alert" },
+      "unavailable": { "bg": "#FDECEC", "text": "#D62828", "icon": "x" },
+      "pending": { "bg": "#E3F2FD", "text": "#14213D", "icon": "clock" },
+      "confirmed": { "bg": "#E8F5ED", "text": "#168B55", "icon": "check" },
+      "failed": { "bg": "#FDECEC", "text": "#D62828", "icon": "x" },
+      "conditionalDelivery": { "bg": "#FFF3E0", "text": "#F2A900", "icon": "info" }
+    },
+    "operation": {
+      "exchange": { "label": "Échange vide contre pleine", "color": "#F26B1D" },
+      "fullBottleSale": { "label": "Achat bouteille pleine", "color": "#14213D" },
+      "refill": { "label": "Recharge (station)", "color": "#168B55" }
+    }
+  }
+}

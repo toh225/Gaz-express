@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix GAZ EXPRESS",
+  "description": "Plateforme PWA de commande, paiement Mobile Money et suivi en temps réel de bouteilles de gaz GPL au Bénin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

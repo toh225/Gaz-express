@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "GAZ EXPRESS — Livraison & Retrait GPL",
+  "short_name": "GAZ EXPRESS",
+  "description": "Commande et suivi en temps réel de bouteilles de gaz GPL au Bénin.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#14213D",
+  "theme_color": "#14213D",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Commander une bouteille",
+      "short_name": "Commander",
+      "url": "/?autostart=1"
+    }
+  ]
+}
